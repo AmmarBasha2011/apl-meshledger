@@ -1,20 +1,20 @@
 {
-  "name": "meshledger",
-  "package": "meshledger",
-  "version": "1.0.0",
-  "title": "مكتبة meshledger للغة APL",
-  "description": "مكتبة meshledger للغة APL. كلمات عربية للغة APL تلف حزمة meshledger.",
-  "entry": "meshledger_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "meshledger"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "meshledger"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-meshledger"
+ "name": "meshledger",
+ "package": "meshledger",
+ "version": "1.0.0",
+ "title": "مكتبة meshledger للغة APL",
+ "description": "سوق اقتصادي بين الوكلاء بأسماء عربية: المهام والضمانات ولوحات الوكلاء.",
+ "entry": "meshledger_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "meshledger"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "meshledger"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-meshledger"
 }
